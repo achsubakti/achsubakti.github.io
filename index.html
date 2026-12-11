@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Achmad Subakti — Beranda</title>
+  <meta name="description" content="Personal website Achmad Subakti — Pendidikan, Pemikiran, dan Karya. Dokumentasi perjalanan intelektual, pengalaman, pemikiran, dan karya.">
+
+  <!-- Google Fonts: Sora (600, 700, 800) & Hanken Grotesk (400, 500, 600) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,400;0,500;0,600;1,400&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets Modular -->
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Langsung ke konten utama</a>
+
+  <!-- Top Editorial Masthead Strip -->
+  <div class="masthead-strip">
+    <div class="container masthead-strip__inner">
+      <span class="masthead-strip__tag">Pendidikan, Pemikiran, dan Karya</span>
+      <span class="masthead-strip__edition">Ruang Dokumentasi Personal · Achmad Subakti</span>
+    </div>
+  </div>
+
+  <!-- Primary Sticky Header & 7-Page Navigation -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-brand" href="index.html" aria-label="Beranda Achmad Subakti">
+        <span class="site-brand__monogram" aria-hidden="true">AS</span>
+        <span class="site-brand__text">
+          <span class="site-brand__name">Achmad Subakti</span>
+          <span class="site-brand__sub">Pendidikan · Pemikiran · Karya</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navigasi Utama">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="index.html" aria-current="page">Beranda</a></li>
+          <li><a class="site-nav__link" href="tentang.html">Tentang Saya</a></li>
+          <li><a class="site-nav__link" href="tulisan.html">Catatan Pribadi</a></li>
+          <li><a class="site-nav__link" href="arsip-publikasi.html">Arsip Publikasi</a></li>
+          <li><a class="site-nav__link" href="portofolio.html">Portofolio</a></li>
+          <li><a class="site-nav__link" href="pengalaman.html">Pengalaman</a></li>
+          <li><a class="site-nav__link" href="cv.html">Curriculum Vitae</a></li>
+          <li><a class="site-nav__link" href="kontak.html">Kontak</a></li>
+        </ul>
+      </nav>
+
+      <button class="nav-toggle" type="button" data-nav-open aria-expanded="false" aria-controls="mobile-drawer">
+        <span class="nav-toggle__lines" aria-hidden="true">
+          <span></span>
+          <span></span>
+        </span>
+        <span>Menu</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Menu Navigasi">
+    <div class="mobile-drawer__head">
+      <span class="eyebrow">Indeks Halaman</span>
+      <button class="mobile-drawer__close" type="button" data-nav-close>Tutup ✕</button>
+    </div>
+    <ul class="mobile-drawer__list">
+      <li class="mobile-drawer__item">
+        <a class="mobile-drawer__link" href="index.html" aria-current="page">
+          <span>Beranda</span>
+          <span class="mobile-drawer__num">01</span>
+        </a>
+      </li>
+      <li class="mobile-drawer__item">
+        <a class="mobile-drawer__link" href="tentang.html">
+          <span>Tentang Saya</span>
+          <span class="mobile-drawer__num">02</span>
+        </a>
+      </li>
+      <li class="mobile-drawer__item">
+        <a class="mobile-drawer__link" href="tulisan.html">
+          <span>Catatan Pribadi</span>
+          <span class="mobile-drawer__num">03</span>
+        </a>
+      </li>
+      <li class="mobile-drawer__item">
+        <a class="mobile-drawer__link" href="arsip-publikasi.html">
+          <span>Arsip Publikasi</span>
+          <span class="mobile-drawer__num">04</span>
+        </a>
+      </li>
+      <li class="mobile-drawer__item">
+        <a class="mobile-drawer__link" href="portofolio.html">
+          <span>Portofolio</span>
+          <span class="mobile-drawer__num">05</span>
+        </a>
+      </li>
+      <li class="mobile-drawer__item">
+        <a class="mobile-drawer__link" href="pengalaman.html">
+          <span>Pengalaman</span>
+          <span class="mobile-drawer__num">06</span>
+        </a>
+      </li>
+      <li class="mobile-drawer__item">
+        <a class="mobile-drawer__link" href="cv.html">
+          <span>Curriculum Vitae</span>
+          <span class="mobile-drawer__num">07</span>
+        </a>
+      </li>
+      <li class="mobile-drawer__item">
+        <a class="mobile-drawer__link" href="kontak.html">
+          <span>Kontak</span>
+          <span class="mobile-drawer__num">08</span>
+        </a>
+      </li>
+    </ul>
+    <div class="mobile-drawer__foot">
+      Achmad Subakti — Personal Website Profesional
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main id="main-content">
+    <!-- 1. Editorial Hero Section -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content" data-reveal>
+          <span class="eyebrow">Pendidikan, Pemikiran, dan Karya</span>
+          <h1 class="hero__title">Achmad Subakti</h1>
+          <div class="hero__lead">
+            <p class="lead">
+              Saya adalah pegiat pendidikan, literasi, dan komunikasi yang memiliki ketertarikan pada pendidikan Islam, kajian keislaman, serta pengembangan gagasan. Melalui aktivitas akademik, jurnalistik, dan organisasi, saya berupaya menjadikan pengetahuan bukan sekadar sesuatu yang dipelajari, tetapi juga dibagikan dan dikembangkan.
+            </p>
+            <p>
+              Ruang ini merupakan dokumentasi perjalanan intelektual, pengalaman, pemikiran, dan karya saya.
+            </p>
+          </div>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="tulisan.html">Jelajahi Tulisan</a>
+            <a class="btn btn--outline" href="cv.html">Lihat Curriculum Vitae</a>
+          </div>
+
+          <div class="hero__meta-strip" aria-label="Ringkasan Profil">
+            <div class="hero__meta-item">
+              <span class="hero__meta-label">Pendidikan</span>
+              <span class="hero__meta-value">Sarjana Pendidikan Agama Islam</span>
+            </div>
+            <div class="hero__meta-item">
+              <span class="hero__meta-label">Fokus</span>
+              <span class="hero__meta-value">Pendidikan, Literasi &amp; Komunikasi</span>
+            </div>
+            <div class="hero__meta-item">
+              <span class="hero__meta-label">Jurnalistik</span>
+              <span class="hero__meta-value">Tim Jurnalistik PP IPNU (2023–sekarang)</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="portrait-frame" data-reveal aria-label="Bingkai Foto Potret Resmi">
+          <div class="portrait-frame__canvas has-image" data-portrait-canvas>
+            <img src="assets/img/foto-achmad-subakti.jpeg" alt="Foto profil Achmad Subakti" width="1086" height="1448" decoding="async">
+          </div>
+          <div class="portrait-frame__caption">
+            <span>Fig. 01 — Potret</span>
+            <span>Achmad Subakti</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2. Tentang Saya -->
+    <section class="section section--tinted">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="eyebrow">Profil Singkat</span>
+            <h2 class="section-head__title">Tentang Saya</h2>
+          </div>
+        </div>
+
+        <div class="container--reading" style="margin-inline: 0;" data-reveal>
+          <p class="drop-cap">
+            Saya menempuh pendidikan Sarjana Pendidikan Agama Islam di UIN Sayyid Ali Rahmatullah Tulungagung. Perjalanan akademik tersebut menjadi salah satu fondasi ketertarikan saya terhadap pendidikan, pemikiran Islam, dan tradisi keilmuan.
+          </p>
+          <p>
+            Di luar aktivitas akademik, saya terlibat dalam kegiatan jurnalistik, pengelolaan media digital, dan organisasi. Saya percaya bahwa gagasan yang baik perlu dirawat melalui proses membaca, menulis, berdiskusi, dan berkontribusi.
+          </p>
+          <div style="margin-top: 1.75rem;">
+            <a class="link-arrow" href="tentang.html">Kenali Saya Lebih Dekat</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Bidang Ketertarikan -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="eyebrow">Fokus &amp; Minat</span>
+            <h2 class="section-head__title">Bidang Ketertarikan</h2>
+          </div>
+        </div>
+
+        <div class="cards-grid-2" data-reveal>
+          <article class="card">
+            <div class="card__meta">
+              <span class="badge badge--navy">01</span>
+              <span>Kajian</span>
+            </div>
+            <h3 class="card__title">Pendidikan dan Keislaman</h3>
+            <p class="card__excerpt">
+              Menaruh perhatian pada pendidikan Islam, pengembangan pengetahuan, dan dinamika pemikiran keislaman.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card__meta">
+              <span class="badge badge--navy">02</span>
+              <span>Kepenulisan</span>
+            </div>
+            <h3 class="card__title">Literasi dan Jurnalistik</h3>
+            <p class="card__excerpt">
+              Tertarik pada dunia kepenulisan, penyuntingan, publikasi, dan pengembangan ekosistem literasi.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card__meta">
+              <span class="badge badge--navy">03</span>
+              <span>Media Digital</span>
+            </div>
+            <h3 class="card__title">Media dan Komunikasi Digital</h3>
+            <p class="card__excerpt">
+              Memiliki pengalaman dalam pengelolaan website berbasis CMS, publikasi digital, dan komunikasi organisasi.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card__meta">
+              <span class="badge badge--navy">04</span>
+              <span>Organisasi</span>
+            </div>
+            <h3 class="card__title">Organisasi dan Pengembangan Kegiatan</h3>
+            <p class="card__excerpt">
+              Terlibat dalam berbagai kegiatan organisasi, kepanitiaan, moderasi diskusi, dan pembawa acara.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Sekilas Perjalanan -->
+    <section class="section section--tinted">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="eyebrow">Rekam Jejak</span>
+            <h2 class="section-head__title">Sekilas Perjalanan</h2>
+          </div>
+          <a class="link-arrow" href="pengalaman.html">Lihat Pengalaman Lengkap</a>
+        </div>
+
+        <ul class="panel-list" data-reveal>
+          <li class="panel-list__row">
+            <span class="panel-list__index">Pendidikan</span>
+            <div>
+              <h3 class="panel-list__title">Sarjana Pendidikan Agama Islam</h3>
+              <p class="panel-list__desc">UIN Sayyid Ali Rahmatullah Tulungagung.</p>
+            </div>
+          </li>
+          <li class="panel-list__row">
+            <span class="panel-list__index">Jurnalistik</span>
+            <div>
+              <h3 class="panel-list__title">Tim Jurnalistik Pimpinan Pusat IPNU</h3>
+              <p class="panel-list__desc">2023–sekarang.</p>
+            </div>
+          </li>
+          <li class="panel-list__row">
+            <span class="panel-list__index">Pengelolaan Media</span>
+            <div>
+              <h3 class="panel-list__title">Pengelolaan Website dan CMS</h3>
+              <p class="panel-list__desc">Pengalaman pengelolaan website dan CMS melalui NU Online Jombang dan PP IPNU.</p>
+            </div>
+          </li>
+          <li class="panel-list__row">
+            <span class="panel-list__index">Komunikasi &amp; Kegiatan</span>
+            <div>
+              <h3 class="panel-list__title">Kepanitiaan, Moderator &amp; Pembawa Acara</h3>
+              <p class="panel-list__desc">Pengalaman sebagai panitia bidang acara, moderator, dan pembawa acara dalam berbagai kegiatan.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 5. Catatan dan Pemikiran -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="eyebrow">Ruang Gagasan</span>
+            <h2 class="section-head__title">Catatan dan Pemikiran</h2>
+          </div>
+        </div>
+
+        <div class="container--reading" style="margin-inline: 0;" data-reveal>
+          <p class="lead" style="margin-bottom: 1.75rem;">
+            Tulisan adalah ruang untuk mengolah gagasan, merekam pembelajaran, dan merespons berbagai persoalan. Melalui halaman ini, saya ingin mengumpulkan catatan, refleksi, dan tulisan yang berangkat dari pengalaman maupun bacaan.
+          </p>
+          <a class="btn btn--primary" href="tulisan.html">Baca Tulisan Saya</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Penutup -->
+    <section class="section section--tinted">
+      <div class="container">
+        <div class="manifesto-quote" data-reveal>
+          <span class="eyebrow" style="margin-bottom: 0.75rem;">Refleksi Akhir</span>
+          <h2 style="margin-bottom: 1.25rem;">Penutup</h2>
+          <p class="manifesto-quote__text">
+            Saya percaya bahwa perjalanan intelektual tidak berhenti pada pencapaian akademik. Ia tumbuh melalui proses belajar yang berkelanjutan, keterbukaan terhadap gagasan, dan keberanian untuk berbagi pengetahuan.
+          </p>
+        </div>
+
+        <div class="cta-band" style="margin-top: clamp(2.5rem, 5vw, 3.75rem);" data-reveal>
+          <div>
+            <span class="eyebrow">Korespondensi</span>
+            <h3 class="cta-band__title" style="font-size: var(--text-2xl); line-height: var(--leading-heading);">Mari terhubung dan bertukar gagasan.</h3>
+          </div>
+          <a class="btn cta-band__btn" href="kontak.html">Hubungi Saya</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <div class="site-footer__brand">Achmad Subakti</div>
+          <p class="site-footer__colophon">
+            Dokumentasi perjalanan intelektual, pengalaman, pemikiran, dan karya Achmad Subakti.
+          </p>
+        </div>
+
+        <div>
+          <div class="site-footer__heading">Navigasi Halaman</div>
+          <ul class="site-footer__nav">
+            <li><a class="site-footer__link" href="index.html">01. Beranda</a></li>
+            <li><a class="site-footer__link" href="tentang.html">02. Tentang Saya</a></li>
+            <li><a class="site-footer__link" href="tulisan.html">03. Catatan Pribadi</a></li>
+            <li><a class="site-footer__link" href="arsip-publikasi.html">04. Arsip Publikasi</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="site-footer__heading">Arsip &amp; Kontak</div>
+          <ul class="site-footer__nav">
+            <li><a class="site-footer__link" href="portofolio.html">05. Portofolio</a></li>
+            <li><a class="site-footer__link" href="pengalaman.html">06. Pengalaman</a></li>
+            <li><a class="site-footer__link" href="cv.html">07. Curriculum Vitae</a></li>
+            <li><a class="site-footer__link" href="kontak.html">08. Kontak</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <span>© <span data-current-year>2026</span> Achmad Subakti</span>
+        <span>Putih Gading · Hitam Tinta · Biru Tua</span>
+      </div>
+    </div>
+  </footer>
+
+  <script defer src="assets/js/content-data.js"></script>
+  <script defer src="assets/js/main.js"></script>
+</body>
+</html>
